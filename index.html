@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biletlim - Avtobus Bileti</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="top-bar">
+                <span class="time">01:04</span>
+                <div class="top-icons">
+                    <div class="notification-badge">
+                        <i class="fa-regular fa-bell"></i>
+                    </div>
+                    <i class="fa-solid fa-bars menu-icon"></i>
+                </div>
+            </div>
+            
+            <div class="logo-container">
+                <div class="logo-mock">
+                    <i class="fa-solid fa-bus-simple logo-bus"></i>
+                    <h1>BİLETİM</h1>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="search-card">
+                <div class="input-group">
+                    <div class="icon-column">
+                        <i class="fa-solid fa-location-dot pin-icon"></i>
+                        <div class="dot-line"></div>
+                    </div>
+                    <div class="field-column">
+                        <label>Haradan</label>
+                        <input type="text" placeholder="Gediş məntəqəsi">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="icon-column">
+                        <i class="fa-solid fa-location-dot pin-icon gray-pin"></i>
+                    </div>
+                    <div class="field-column">
+                        <label>Haraya</label>
+                        <input type="text" placeholder="Təyinat məntəqəsi">
+                    </div>
+                </div>
+            </div>
+
+            <div class="date-card">
+    <i class="fa-regular fa-calendar-days date-icon"></i>
+    <div class="date-info">
+        <label for="travel-date">Gediş tarixi</label>
+        <input type="date" id="travel-date" class="date-picker-input" value="2026-05-19">
+    </div>
+</div>
+
+            <a href="reysler.html" style="text-decoration: none; display: flex; flex-direction: column;">
+    <button class="search-btn" style="width: 100%;">Axtar</button>
+</a>
+        </main>
+
+        <footer class="bottom-nav">
+            <div class="nav-item">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>Biletlərim</span>
+            </div>
+            <div class="nav-item">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Tarixçə</span>
+            </div>
+            <div class="nav-item main-search-item">
+                <div class="search-circle">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Xəritə</span>
+            </div>
+            <div class="nav-item">
+                <i class="fa-regular fa-user"></i>
+                <span>Profilim</span>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>

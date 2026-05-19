@@ -1,0 +1,470 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfbfe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Mobil Ekran Çərçivəsi (Simulyasiya üçün) */
+.app-container {
+    width: 100%;
+    max-width: 410px;
+    height: 840px;
+    background-color: #f7f6fb;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Üst Göy Hissə */
+.header {
+    background-color: #3b66de;
+    padding: 15px 20px 40px 20px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    color: white;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.top-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+}
+
+.notification-badge {
+    position: relative;
+}
+
+.notification-badge::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 6px;
+    height: 6px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+/* Loqo dizaynı */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.logo-mock {
+    text-align: center;
+}
+
+.logo-bus {
+    font-size: 45px;
+    margin-bottom: 5px;
+}
+
+.logo-mock h1 {
+    font-size: 26px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* Əsas Kontent */
+.main-content {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: -20px; /* Kartı bir az yuxarı çıxarmaq üçün */
+}
+
+/* Axtarış Kartı (Haradan - Haraya) */
+.search-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20px;
+}
+
+.pin-icon {
+    color: #555;
+    font-size: 18px;
+}
+
+.dot-line {
+    width: 2px;
+    height: 40px;
+    border-left: 2px dotted #ccc;
+    margin: 5px 0;
+}
+
+.field-column {
+    flex: 1;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.input-group:last-child .field-column {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.field-column label {
+    display: block;
+    font-size: 13px;
+    color: #888;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.field-column input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Tarix Kartı */
+.date-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.date-icon {
+    font-size: 20px;
+    color: #888;
+}
+
+.date-info label {
+    display: block;
+    font-size: 13px;
+    color: #888;
+    font-weight: 600;
+}
+
+.date-text {
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Axtar Düyməsi */
+.search-btn {
+    background-color: #3b66de;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.search-btn:active {
+    background-color: #2a52c2;
+}
+
+/* Alt Menyu */
+.bottom-nav {
+    background-color: #1e293b;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0 20px 0;
+    position: relative;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #94a3b8;
+    font-size: 11px;
+    cursor: pointer;
+    width: 60px;
+}
+
+.nav-item i {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+/* Ortadakı Böyüdücü İkonunun Çevrəsi */
+.main-search-item {
+    position: relative;
+    top: -25px;
+}
+
+.search-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #3b66de;
+    border: 5px solid #1e293b;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.2);
+}
+
+.search-circle i {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+
+.nav-item:hover, .nav-item.active {
+    color: white;
+}
+.date-picker-input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+    background: transparent;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+
+.date-picker-input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.reysler-header {
+    padding-bottom: 20px;
+}
+
+.page-title-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.page-title-area h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Tarix Karuseli */
+.date-carousel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.arrow-icon {
+    font-size: 14px;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.date-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 10px;
+    min-width: 55px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.date-item .day-name {
+    font-size: 12px;
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+.date-item .day-num {
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* Seçilmiş Ağ Tarih Kartı */
+.date-item.active {
+    background-color: white;
+    color: #3b66de;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.reys-list {
+    margin-top: 10px !important;
+    overflow-y: auto; /* Kartlar çox olsa aşağı sürüşdürmək üçün */
+}
+
+.reys-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 1px solid #f0edf7;
+}
+
+.reys-main-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Vaxt oxu dizaynı */
+.route-timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.timeline-stop {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 24px;
+}
+
+.time-text {
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
+    width: 45px;
+}
+
+.circle-icon {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.open-circle {
+    border: 2px solid #3b66de;
+    background: white;
+}
+
+.closed-circle {
+    background: #000;
+}
+
+.vertical-line {
+    width: 2px;
+    height: 16px;
+    background-color: #000;
+    margin-left: 59px; 
+}
+
+.city-blue {
+    color: #3b66de;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+.price-info {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nv-no {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222;
+}
+
+.price-tag {
+    font-size: 13px;
+}
+
+.price-label {
+    color: #000;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.price-value {
+    color: #3b66de;
+    font-weight: bold;
+}
+
+/* Kartın alt hissəsi */
+.reys-footer {
+    border-top: 1px solid #f3f2f7;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.vacant-seats {
+    color: #3b66de;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.details-btn {
+    color: #222;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
